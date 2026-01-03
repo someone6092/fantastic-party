@@ -1,0 +1,70 @@
+body {
+    font-family: sans-serif;
+    background-color: aliceblue;
+}
+
+header {
+    background-color: navy;
+    padding: 10px;
+    color: lightcyan;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    background-color: azure;
+    padding: 5px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+main h1 {
+    font-size: 25px;
+    color: blueviolet;
+    text-align: center;
+    border: 2px solid blueviolet;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+footer p {
+    text-decoration: white;
+    padding: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    background-color: lightblue;
+    color: navy;
+    padding: 10px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+main {
+    padding: 25px;
+}
+
+.product {
+    background-color: lightblue;
+    padding: 25px;
+    border: 10px solid cadetblue;
+    border-radius: 10px;
+}
+
+.section {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.button {
+    text-decoration: none;
+    background-color: cadetblue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
